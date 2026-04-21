@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Heart Gift Website</title>
+  <link href="https://fonts.googleapis.com/css2?family=Georgia&family=Dancing+Script&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: url('login-bg.jpg') no-repeat center center fixed; /* replace with your image */
+      background-size: cover;
+      font-family: 'Georgia', serif;
+      color: gold;
+    }
+    .login-box {
+      background: rgba(34, 139, 34, 0.8); /* forest green with transparency */
+      border: 2px solid gold;
+      border-radius: 15px;
+      padding: 30px;
+      width: 300px;
+      margin: 100px auto;
+      text-align: center;
+      color: gold;
+    }
+    .login-box input {
+      padding: 10px;
+      margin: 10px;
+      border: 1px solid gold;
+      background: forestgreen;
+      color: gold;
+      width: 90%;
+    }
+    .login-box button {
+      <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Heart Gift Website</title>
+  <link href="https://fonts.googleapis.com/css2?family=Georgia&family=Dancing+Script&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: url('login-bg.jpg') no-repeat center center fixed; /* replace with your image */
+      background-size: cover;
+      font-family: 'Georgia', serif;
+      color: gold;
+    }
+
+    .login-box {
+      background: rgba(34, 139, 34, 0.8); /* forest green with transparency */
+      border: 2px solid gold;
+      border-radius: 15px;
+      padding: 30px;
+      width: 300px;
+      margin: 100px auto;
+      text-align: center;
+      color: gold;
+    }
+
+    .login-box input {
+      padding: 10px;
+      margin: 10px;
+      border: 1px solid gold;
+      background: forestgreen;
+      color: gold;
+      width: 90%;
+    }
+
+    .login-box button {
+      background: gold;
+      color: forestgreen;
+      padding: 10px 20px;
+      border: none;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    .login-box button:hover {
+      background: #ffd700;
+      box-shadow: 0 0 10px gold;
+    }
+
+    .letter {
+      display: none; /* hidden until login */
+      background: rgba(34, 139, 34, 0.9);
+      color: gold;
+      padding: 30px;
+      border: 2px solid gold;
+      border-radius: 15px;
+      max-width: 700px;
+      margin: 50px auto;
+      font-family: 'Dancing Script', cursive;
+      text-align: center;
+    }
+
+    .gallery {
+      margin-top: 20px;
+    }
+
+    .gallery img {
+      width: 200px;
+      margin: 10px;
+      border: 2px solid gold;
+      border-radius: 10px;
+    }
+
+    /* Hidden audio */
+    #bgMusic {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <!-- Login Section -->
+  <div class="login-box" id="loginBox">
+    <h2>Login</h2>
+    <form onsubmit="showLetter(event)">
+      <input type="text" placeholder="Username" required><br>
+      <input type="password" placeholder="Password" required><br>
+      <button type="submit">Login</button>
+    </form>
+  </div>
+
+  <!-- Letter & Gallery Section -->
+  <div class="letter" id="letterSection">
+    <h1>My Letter to You</h1>
+    <p>
+      Hi my baby,<br><br>
+      Happy 24th Birthday, my love! I’m so grateful that I get to celebrate this special day with you, it’s your second birthday that we get to celebrate together :( , and each one feels more meaningful than the last. Being with you makes me happier than I could ever put into words, and I love you the mostest baby, every single day.<br><br>
+      I can’t wait to watch us grow side by side, becoming stronger and better together, building the life we want for ourselves. Thank you for being my partner, my comfort, my safeplace, and my baby.<br><br>
+      I love you<br>
+      Alyssa &lt;3
+    </p>
+    <div class="gallery">
+      <img src="photo01.jpg.jpeg" alt="Memory 1">
+      <img src="photo02.jpg.jpeg" alt="Memory 2">
+      <img src="photo03.jpg.jpeg" alt="Memory 3">
+    </div>
+  </div>
+
+  <!-- Hidden Music -->
+  <audio id="bgMusic" autoplay loop>
+    <source src="song.mp3.mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+  </audio>
+
+  <script>
+    function showLetter(event) {
+      event.preventDefault();
+      document.getElementById('loginBox').style.display = 'none';
+      document.getElementById('letterSection').style.display = 'block';
+      document.getElementById('bgMusic').play(); // start music automatically
+    }
+  </script>
+</body>
+</html>
